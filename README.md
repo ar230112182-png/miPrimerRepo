@@ -2,6 +2,9 @@
 Mi primer repositorio yuyuuyu
 
 
+un coming mas desde mi gir
+
+
 Mi primera contribucion local de gi
 
 
